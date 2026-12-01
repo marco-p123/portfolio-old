@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Engineering portfolio of Marco Petrucci, a mechanical engineering student at the University of Pittsburgh.">
+        <title>Dorms for Tomorrow | Marco Petrucci</title>
+        <link rel="stylesheet" href="../css/style.css">
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+        <header class="site-header">
+            <div class="wrap nav">
+                <a class="brand" href="../index.html">Marco Petrucci</a>
+                <nav aria-label="Main navigation">
+                    <a href="../index.html#about">About</a>
+                    <a href="../index.html#projects">Projects</a>
+                    <a href="../index.html#contact">Contact</a>
+                </nav>
+            </div>
+        </header>
+        <main class="wrap detail" id="main">
+            <a class="back-link" href="../index.html#projects">← All projects</a>
+            <header class="project-heading">
+                <p class="eyebrow">First-year engineering · Sustainability</p>
+                <h1>Dorms for Tomorrow</h1>
+                <p class="lead">A team design project focused on reducing energy waste in residence halls at the University of Pittsburgh.</p>
+                <dl class="facts">
+                    <div>
+                        <dt>Team</dt>
+                        <dd>ENGR 0011 Team 19: Jacob Schwalm, Will Klipp-Kuo, Marco Petrucci</dd>
+                    </div>
+                    <div>
+                        <dt>My role</dt>
+                        <dd>Smart power strip concept and prototype</dd>
+                    </div>
+                    <div>
+                        <dt>Status</dt>
+                        <dd>In progress - Digital prototype</dd>
+                    </div>
+                </dl>
+            </header>
+            <article class="project-body">
+                <section class="detail-section">
+                    <h2>The challenge</h2>
+                    <p>Our assignment was to design a way to reduce energy consumption at Pitt. We observed Forbes Hall, Litchfield Towers, and the recreation center, and interviewed first-year students and a second-year resident assistant. The people we interviewed identified residence halls as a major source of energy waste.</p>
+                    <blockquote>How might we reduce the energy wasted by students in Pitt’s residence halls?</blockquote>
+                </section>
+                <section class="detail-section">
+                    <h2>Exploring solutions</h2>
+                    <p>We developed three initial concepts: an energy leaderboard for residence halls, an energy-saving app for remotely controlling lights and tracking usage, and a smart power strip that would automatically shut off inactive devices.</p>
+                    <div class="figure-grid alternatives">
+                        <figure class="project-figure ">
+                            <a href="../assets/images/sustainability/leaderboard-cover.jpg">
+                                <img src="../assets/images/sustainability/leaderboard-cover.jpg" alt="Handwritten prototype of a dorm leaderboard" loading="lazy">
+                            </a>
+                            <figcaption>Leaderboard concept</figcaption>
+                        </figure>
+                        <figure class="project-figure ">
+                            <a href="../assets/images/sustainability/app-sketch.jpg">
+                                <img src="../assets/images/sustainability/app-sketch.jpg" alt="Hand-drawn energy usage and light control app" loading="lazy">
+                            </a>
+                            <figcaption>Energy-saving app concept</figcaption>
+                        </figure>
+                        <figure class="project-figure ">
+                            <a href="../assets/images/sustainability/power-strip-sketch.jpg">
+                                <img src="../assets/images/sustainability/power-strip-sketch.jpg" alt="Dimensioned sketch of a power strip" loading="lazy">
+                            </a>
+                            <figcaption>Smart power strip concept</figcaption>
+                        </figure>
+                    </div>
+                </section>
+                <section class="detail-section">
+                    <h2>My contribution: smart power strip</h2>
+                    <p>My individual prototype was a smart power strip designed to reduce standby power consumption. I created a concept sketch and a low-fidelity physical mockup to show the outlet layout, power display, and controls.</p>
+                    <p>The proposed design would use a microcontroller to monitor power draw and shut off inactive devices. Other planned features included individual outlet control, app integration, and surge and overload protection. Key engineering challenges were distinguishing active and standby power at each outlet and safely supplying low-voltage power to the controller.</p>
+                    <div class="figure-grid two">
+                        <figure class="project-figure ">
+                            <a href="../assets/images/sustainability/power-strip-sketch.jpg">
+                                <img src="../assets/images/sustainability/power-strip-sketch.jpg" alt="Annotated concept sketch of the smart power strip showing dimensions, outlets and power display" loading="lazy">
+                            </a>
+                            <figcaption>My initial concept sketch</figcaption>
+                        </figure>
+                        <figure class="project-figure ">
+                            <a href="../assets/images/sustainability/power-strip-prototype.jpg">
+                                <img src="../assets/images/sustainability/power-strip-prototype.jpg" alt="Physical power-strip mockup with drawn outlets and a power display" loading="lazy">
+                            </a>
+                            <figcaption>My first low-fidelity prototype (nonfunctional mockup)</figcaption>
+                        </figure>
+                    </div>
+                </section>
+                <section class="detail-section">
+                    <h2>Selected team design: energy leaderboard</h2>
+                    <p>Our team decided to move forward with the leaderboard rather than the smart power strip. The concept is to display daily energy use in residence hall lobbies, rank the five leading dorms, award points to top-performing teams each week, and give a prize to the team with the most points at the end of the year. The aim is to make energy use visible and encourage students to save energy through friendly competition.</p>
+                    <figure class="project-figure leaderboard-full">
+                        <a href="../assets/images/sustainability/leaderboard.jpg">
+                            <img src="../assets/images/sustainability/leaderboard.jpg" alt="Photograph of the first handwritten leaderboard prototype on a whiteboard, including rank, dorm name and example daily and weekly energy usage" loading="lazy">
+                        </a>
+                        <figcaption>First team leaderboard prototype. The displayed numbers are prototype examples, not verified energy measurements.</figcaption>
+                    </figure>
+                </section>
+                <section class="detail-section">
+                    <h2>Digital leaderboard prototype</h2>
+                    <p>We moved from a whiteboard mockup to an interactive website. The prototype shows weekly rankings, points, overall standings, past weeks, and energy use graphs. It compares residence halls using weekly energy consumption per resident, rather than total usage alone.</p>
+                    <p>The dashboard also includes a display mode and configuration controls for editing sample data. The current figures are examples, not actual measured energy savings.</p>
+                    <a class="button" href="https://marco-p123.github.io/dormsfortomorrow/" target="_blank" rel="noopener noreferrer">Open the live leaderboard
+                    </a>
+                </section>
+                <section class="detail-section">
+                    <h2>Current status and next steps</h2>
+                    <p>The digital leaderboard is still in progress. Next, we need to improve the interface, check how we compare energy use between dorms, and get feedback from students. No measured energy savings or final testing results are available yet.</p>
+                </section>
+            </article>
+            <a class="back-link bottom-link" href="../index.html#projects">← Back to projects</a>
+        </main>
+        <footer id="contact" class="site-footer">
+            <div class="wrap footer-inner">
+                <div>
+                    <h2>Contact</h2>
+                    <p>Marco Petrucci · University of Pittsburgh</p>
+                </div>
+                <div class="contact-links">
+                    <a href="mailto:marcoattilio10@gmail.com">Email</a>
+                    <a href="https://www.linkedin.com/in/marco-petrucci-91959043a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com/marco-p123" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
